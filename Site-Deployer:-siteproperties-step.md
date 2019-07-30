@@ -10,7 +10,7 @@ The step is triggered in the options by the keyword *siteproperties*.
     options.push("siteproperties");
 
 # Data
-The step uses data in the SiteProperties folder, within the properties.xml file located at \SiteDefinitions\{package}\SiteProperties\properties.xml
+The step uses data in the SiteProperties folder, within the properties.xml file located at \SiteDefinitions\ {package}\SiteProperties\properties.xml
  
     <?xml version="1.0" encoding="utf-8" ?>
     <sites>    
