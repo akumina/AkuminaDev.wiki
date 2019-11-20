@@ -7,6 +7,8 @@ This article details how to configure the Akumina App Manager to obtain the clie
 ## Assumptions
 It is assumed that you have the **ClientId**,**ClientSecret**,**AppOnlyClientId** and **AppOnlyClientSecret** keys from the web.config file.
 
+>NOTE: **AppOnlyClientId** and **AppOnlyClientSecret** may not be in use.
+
 ## Add the keys to the key vault
 In the Azure key vault, create a new secret. For the **Value**, set it to be:
 
@@ -28,5 +30,3 @@ In the **web.config** file, remove the values present in the **ClientId**,**Clie
     <add key="ClientSecret" value="" />
     <add key="AppOnlyClientId" value="" />
     <add key="AppOnlyClientSecret" value="" />
-
-NOTE: **AppOnlyClientId** and **AppOnlyClientSecret** may not be in use.
