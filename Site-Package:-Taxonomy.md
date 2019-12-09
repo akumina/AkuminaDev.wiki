@@ -2,7 +2,7 @@
 All versions of Akumina
 
 # Site Creator Step
-The site creator step that uploads files is “Add Term Sets”, in the class Akumina.SiteProvisioning.CoreSteps.AddTermSets.
+The site creator step that creates taxonomy term sets and terms is "**Add Term Sets**", in the class Akumina.SiteProvisioning.CoreSteps.AddTermSets.
  
 ![](https://akuminadownloads.blob.core.windows.net/wiki/training/images/sitepackages/addtermsets-step.png)
 
