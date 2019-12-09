@@ -15,7 +15,11 @@ See: https://github.com/akumina/AkuminaDev/wiki/Site-Package-Overview
 
 # Data
 The step deploys term sets based on the path envdir/sitedefinitions/assetdirectory/Taxonomy/terms.xml 
-The XML in this file will determine what gets generated within the site collection term store. In the example shown below, we generate 2 term sets, FAQ Topics and Category, with the structure being created:
+The XML in this file will determine what gets generated within the site collection term store. 
+
+>This step creates, it does not edit. If the top level termset is already present, then no action will be taken.
+
+In the example shown below, we generate 2 term sets, FAQ Topics and Category, with the structure being created:
  
 ![](https://akuminadownloads.blob.core.windows.net/wiki/training/images/sitepackages/addtermsets-data.png)
 
