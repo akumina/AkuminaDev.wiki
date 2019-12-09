@@ -4,7 +4,7 @@ All versions of Akumina
 # Site Creator Step
 The site creator step that uploads files is “Upload Files to Libraries”, in the class Akumina.SiteProvisioning.CoreSteps. UploadFiles.
 
-![](https://akuminadownloads.blob.core.windows.net/wiki/training/images/site packages/Uploadfilesstep.png)
+![](https://akuminadownloads.blob.core.windows.net/wiki/training/images/sitepackages/Uploadfilesstep.png)
  
 # Site Deployer Step
 The site deployer step that uses this is **uploadfiles**
@@ -20,7 +20,7 @@ The step Deploys contents of the path envdir/sitedefinitions/assetdirectory/Uplo
 
 In the example shown below, the 2 Images in the Images_AK folder will be uploaded to the Images_AK library.
  
-![](https://akuminadownloads.blob.core.windows.net/wiki/training/images/site packages/Uploadfilesdata.png)
+![](https://akuminadownloads.blob.core.windows.net/wiki/training/images/sitepackages/Uploadfilesdata.png)
 
 # See Also
 https://github.com/akumina/AkuminaDev/wiki/Site-Package:-UploadFiles-Folder
