@@ -79,7 +79,6 @@ To deploy widget, add a few other tasks prior to the site deployer call to build
 
 | Task | Display Name | Properties |
 | ------------- |---------------------|---------------------|
-| siteCollectionUrl | The site collection URL to deploy to. |
 | Node.js tool installer | Use Node >=8.9.1 | Version Spec: >=8.9.1 |
 | Npm | npm install | Command: install |
 | Npm | npm build | Command: custom |
