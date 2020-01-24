@@ -74,6 +74,23 @@ And we can see the artifacts deployed into the site collection.
 
 ![](https://akuminadownloads.blob.core.windows.net/wiki/training/images/azuredevops/11.png)
 
-References:
+# Deploying widgets
+To deploy widget, add a few other tasks prior to the site deployer call to build and package the widgets:
+
+| Task | Display Name | Properties |
+| ------------- |---------------------|---------------------|
+| siteCollectionUrl | The site collection URL to deploy to. |
+| Node.js tool installer | Use Node >=8.9.1 | Version Spec: >=8.9.1 |
+| Npm | npm install | Command: install |
+| Npm | Npm upgrade | Command: custom |
+|  |  | Command and arguments: upgrade |
+| Npm | npm build | Command: custom |
+|  |  | Command and arguments:run build |
+| npm | npm package | Command: custom |
+|  |  | Command and arguments:run package |
+
+And then you would use either a command line for the site deployer call (shown above), or a "Publish build artifacts" to a drop, which can then be used in a release pipeline.
+
+# References:
 * [Site Deployer: Continuous Site Package Deployment via a console app](https://github.com/akumina/AkuminaTraining/wiki/Site-Deployer:-Continuous-Site-Package-Deployment-via-a-console-app)
 * [Site Deployer 4.1](https://github.com/akumina/AkuminaDev/tree/master/SiteDeployer)
