@@ -490,5 +490,5 @@ You will find the sprequestduration and other headers as shown:
 
 The ones we are interested are defined below:
 
-* sprequestduration – this is the time in milliseconds that SharePoint took to assemble the page. If this number is higher then that indicates a complex page
+* sprequestduration – this is the time in milliseconds that SharePoint took to assemble the page. If this number is higher than that indicates a complex page - are there too many (non Akumina) web parts or other items on the page?
 * x-sharepointhealthscore – This value is on a scale of 0 – 10 and indicates how much load the server where the response came from is experiencing.
