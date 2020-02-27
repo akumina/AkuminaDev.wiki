@@ -474,7 +474,7 @@ If you want to support more libraries, run the following command:
 * Add-SPOTenantCdnOrigin -CdnType Public -OriginUrl "sites/{SiteCollectionName}/MyCustomLibrary"
 
 ***
-# SharePoint Page Performance
+# Troubleshooting SharePoint Page Performance
 Most modern browsers have a form of developer tools where you can see the network calls that are made. Here we can see the performance of the SharePoint pages. Perform the following tasks in the browser to get the output:
 * Developer Tools
 * Network Tab
