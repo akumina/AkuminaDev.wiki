@@ -492,3 +492,16 @@ The ones we are interested are defined below:
 
 * sprequestduration – this is the time in milliseconds that SharePoint took to assemble the page. If this number is higher than that indicates a complex page - are there too many (non Akumina) web parts or other items on the page?
 * x-sharepointhealthscore – This value is on a scale of 0 – 10 and indicates how much load the server where the response came from is experiencing.
+
+***
+# SharePoint CSS theming
+For CSS files, SharePoint will download the contents of he CSS file and append it as a **style** tag under the **link** tag. This has performance mplications and can break styles if the CSS file is very large. For the CSS link, add this attribute to the link to prevent this: 
+
+    ms-design-css-conversion="no" 
+
+Example:
+
+    <link ms-design-css-conversion="no" rel="stylesheet" type="text/css" href="{{SiteUrl}}/Style Library/DigitalWorkPlace/css/digitalworkplace.css"/>
+
+
+
