@@ -91,3 +91,6 @@ And then you would use either a command line for the site deployer call (shown a
 # References:
 * [Site Deployer: Continuous Site Package Deployment via a console app](https://github.com/akumina/AkuminaTraining/wiki/Site-Deployer:-Continuous-Site-Package-Deployment-via-a-console-app)
 * [Site Deployer 4.1](https://github.com/akumina/AkuminaDev/tree/master/SiteDeployer)
+* [Site Deployer 4.5](https://akumina.github.io/docs/Site-Deployer-Version-4-5)
+* [Site Deployer 4.8](https://akumina.github.io/docs/Site-Deployer-Version-4-8)
+* [Site Deployer 5.0](https://akumina.github.io/docs/Site-Deployer-Version-5-0)
