@@ -478,7 +478,7 @@ Set-SPOTenantCdnEnabled -CdnType Public -Enable $false
 ```
 Note that in order to make use of the CDN for font or html files, additional configuration is needed for those extensions:
 ```
-Set-SPOTenantCdnPolicy -CdnType Private -PolicyType IncludeFileExtensions -PolicyValue "CSS,EOT,GIF,ICO,JPEG,JPG,JS,MAP,PNG,SVG,TTF,WOFF,WOFF2,HTML" 
+Set-SPOTenantCdnPolicy -CdnType Public -PolicyType IncludeFileExtensions -PolicyValue "CSS,EOT,GIF,ICO,JPEG,JPG,JS,MAP,PNG,SVG,TTF,WOFF,WOFF2,HTML" 
 ```
 ***
 # Troubleshooting SharePoint Page Performance
