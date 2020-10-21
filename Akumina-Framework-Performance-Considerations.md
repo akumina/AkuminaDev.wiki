@@ -469,16 +469,16 @@ Get-SPOTenantCdnOrigins -CdnType Public
 
 *Note: For Modern sites, this should also be done for `Akumina Library`. We would run the same command for any other library, examples:
 ```
- * Add-SPOTenantCdnOrigin -CdnType Public -OriginUrl "sites/{SiteCollectionName}/Akumina Library"
- * Add-SPOTenantCdnOrigin -CdnType Public -OriginUrl "sites/{SiteCollectionName}/MyCustomLibrary"
+Add-SPOTenantCdnOrigin -CdnType Public -OriginUrl "sites/{SiteCollectionName}/Akumina Library"
+Add-SPOTenantCdnOrigin -CdnType Public -OriginUrl "sites/{SiteCollectionName}/MyCustomLibrary"
 ```
 To Disable: run the following command
 ```
-* Set-SPOTenantCdnEnabled -CdnType Public -Enable $false
+Set-SPOTenantCdnEnabled -CdnType Public -Enable $false
 ```
 Note that in order to make use of the CDN for font or html files, additional configuration is needed for those extensions:
 ```
-* Set-SPOTenantCdnPolicy -CdnType Private -PolicyType IncludeFileExtensions -PolicyValue "CSS,EOT,GIF,ICO,JPEG,JPG,JS,MAP,PNG,SVG,**TTF,WOFF,WOFF2**,**HTML**" 
+Set-SPOTenantCdnPolicy -CdnType Private -PolicyType IncludeFileExtensions -PolicyValue "CSS,EOT,GIF,ICO,JPEG,JPG,JS,MAP,PNG,SVG,**TTF,WOFF,WOFF2**,**HTML**" 
 ```
 ***
 # Troubleshooting SharePoint Page Performance
