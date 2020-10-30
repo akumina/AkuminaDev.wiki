@@ -72,7 +72,7 @@ The Update.xml indicates items that need to be updated or provisioned within lis
 ```
 
 
-### Export.xml
+### Export
 There is also a facility to EXPORT lists. The **exportlists** option is used for this purpose. In the file tools\Akumina.SiteDeployer.exe.config, we specify the lists we want to export in the **exportLists** key:
 
 ```xml
