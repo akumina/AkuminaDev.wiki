@@ -128,3 +128,28 @@ And inside the file, it will have the output of the list data, example:
   ...
 </lists>
 ```
+
+### Tokens
+The following tokens are available for use in the XML:
+
+| Property | Token(s) | Notes |
+| -- | -- | -- |
+| Site Collection ID | {SiteCollectionId} | |
+| Site Collection Title | {SiteCollectionTitle} | |
+| Site Collection URL | {SiteCollectionUrl}	 | |
+| Root web Id | {RootWebId} | The root site of the site collection’s Id |
+| Root Web Title | {RootWebTitle}	 | |
+| Root Web URL | {RootWebUrl}	 | |
+| Web Id | {SiteId} | The current site or web’s Id |
+| Web Title | {SiteTitle} | |
+| Web Url | {SiteUrl} | |
+| List Id | {ListId} | |
+| Random GUID | {NewGuid} |
+| | {NewUniqueGuid} | |
+| | {{NewGuidN}} | |
+| Default language – 1033 | {DefaultLanguageId}	 | |
+| Default language – en-us | {DefaultLanguageCode}	 | |
+| Random Hex | {{Hex:44}}	 | |
+| Now - Datetime | {{DateTime.Now}}	 | |
+| Now - Date | {{DateTime.Now.Date}} | |
+| Now - UTC Date | {{DateTime.UtcNow.Date}}	 | |
