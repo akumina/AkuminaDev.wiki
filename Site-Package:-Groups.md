@@ -16,11 +16,9 @@ The XML in this file will determine what groups get generated within the site co
 
 In the xml shown below, we generate 3 groups, 2 of which have dynamic names based on the site title:
 
-`
-<?xml version="1.0" encoding="utf-8" ?>
-<groups>    
-  <group name="Akumina Admins" description="Admins for the App Manager" />
-  <group name="{SiteTitle} - Content Owner" description="Responsible for approving content. AppManager access." />
-  <group name="{SiteTitle} - Site Owner" description="Business user which manages site and associated permissions." />
-</groups>
-`
+    <?xml version="1.0" encoding="utf-8" ?>
+    <groups>    
+      <group name="Akumina Admins" description="Admins for the App Manager" />
+      <group name="{SiteTitle} - Content Owner" description="Responsible for approving content. AppManager access." />
+      <group name="{SiteTitle} - Site Owner" description="Business user which manages site and associated permissions." />
+    </groups>
