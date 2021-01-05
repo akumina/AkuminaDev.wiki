@@ -33,6 +33,7 @@ The Site Package instructions are located in **_AppManager path_/SiteDefinitions
 | PageLayouts| SharePoint page layouts to be deployed. |
 | Pages| SharePoint pages in the site package (without content) |
 | ProvisionerFiles| Any supporting Javascript, Css, and other artifacts to customie the end user experience inside the Deployment Manager. For example, if selection of a dropdown changes another field, that is located here. |
+| SecurityGroups | Groups that get created for the site. |
 | Solutions| WSP solutions that get placed into the solutions gallery and deployed automatically. |
 | Taxonomy| SharePoint Taxonomy term store definitions that are deployed. |
 | UploadFiles| Each top level folder represents a document library (or equivalent); inside the folders represents the files and folders to deploy to that location. |
