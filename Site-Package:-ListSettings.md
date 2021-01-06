@@ -27,7 +27,7 @@ There are several things you can do while updating the list settings, a
   * Rating="ratings"
 
 # Data
-The step deploys groups based on the path envdir/sitedefinitions/assetdirectory/ListSettings/Update.xml
+The step updates based on the path envdir/sitedefinitions/assetdirectory/ListSettings/Update.xml
 The XML in this file will set properties on lists and libraries inside the SharePoint site. 
 
 >This step updates only, it does not create. If the lists is not present, then an error will be shown.
