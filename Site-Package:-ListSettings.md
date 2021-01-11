@@ -49,3 +49,29 @@ In the xml shown below, we set various properties on lists:
       ></list>
       <list name="ArticleComment_AK" contentType="AkuminaLanguage,ArticleComments" noCrawl="TRUE"></list>    
     </lists>
+
+In the example xml shown below, we various Akumina lists to not be searchable:
+
+    <?xml version="1.0" encoding="utf-8" ?>
+    <lists>
+      <list name="Apps_AK" noCrawl="TRUE"></list>
+      <list name="AppDisplayOrder_AK" noCrawl="TRUE"></list>
+      <list name="Comments_AK" noCrawl="TRUE"></list>
+      <list name="DashboardDragDrop_AK" noCrawl="TRUE"></list>
+      <list name="DashboardWidgetProperties_AK" noCrawl="TRUE"></list>
+      <list name="DashboardWidgets_AK" noCrawl="TRUE"></list>
+      <list name="Forms_AK" noCrawl="TRUE"></list>
+      <list name="FormSubmissions_AK" noCrawl="TRUE"></list>
+      <list name="GenericPages_AK" noCrawl="TRUE"></list>
+      <list name="PageObjects_AK" noCrawl="TRUE"></list>
+      <list name="PageUrls_AK" noCrawl="TRUE"></list>
+      <list name="PageWidgets_AK" noCrawl="TRUE"></list>
+      <list name="Persona_AK" noCrawl="TRUE"></list>
+      <list name="Rail_AK" noCrawl="TRUE"></list>
+      <list name="SettingsAK" noCrawl="TRUE"></list>
+      <list name="Theme_AK" noCrawl="TRUE"></list>
+      <list name="VersionHistory_AK" noCrawl="TRUE"></list>
+      <list name="WorkflowApproval_AK" noCrawl="TRUE"></list>
+  
+      <list name="Images" noCrawl="TRUE"></list>
+    </lists>
