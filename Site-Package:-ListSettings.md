@@ -50,7 +50,7 @@ In the xml shown below, we set various properties on lists:
       <list name="ArticleComment_AK" contentType="AkuminaLanguage,ArticleComments" noCrawl="TRUE"></list>    
     </lists>
 
-In the example xml shown below, we various Akumina lists to not be searchable:
+In the example xml shown below, we set various Akumina lists to not be searchable:
 
     <?xml version="1.0" encoding="utf-8" ?>
     <lists>
