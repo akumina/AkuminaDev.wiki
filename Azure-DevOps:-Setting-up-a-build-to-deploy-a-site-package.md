@@ -31,10 +31,12 @@ In the command line option, please enter in the properties for the site deployer
 | ------------- |---------------------|
 | Display name | Run Akumina.SiteDeployer |
 | Tool | $(Build.SourcesDirectory)\tools\Akumina.SiteDeployer.exe |
-| Arguments | options lists envdir "" assetdirectory DigitalWorkplaceCore spdirectory DigitalWorkplace spurl $(siteCollectionUrl) spuser $(siteCollectionUser) sppassword $(siteCollectionPassword) |
+| Arguments | options lists envdir "" assetdirectory DigitalWorkplaceCore spcontextretrycount 3 spdirectory DigitalWorkplace spurl $(siteCollectionUrl) spuser $(siteCollectionUser) sppassword $(siteCollectionPassword) |
 | Reference name | CmdLine1 |
 
 > The **options** value above indicates what we want to deploy. In our example, we only have lists.
+
+> The **spcontextretrycount 3** value is optional and would be used if there are issues with deploying to the tenant.
 
 > The **assetdirectory** value above depends on the name of your folder in the /sitedefinitions/ folder.
 See the Site deployer documentation for more information.
